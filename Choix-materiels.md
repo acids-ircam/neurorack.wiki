@@ -14,7 +14,7 @@ Bien que compatible aux standard, nos entrées CV et GATE devront etre fortement
 # **Choix de conception:**
 l'épaisseur de 30mm du DevKit impose une largeur de 8 hp (ou 10...) à la facade du module.
 
-le devkit jetson nano de dispose pas de sortie audio analogique un dac I2S doit etre présent sur la board [PCM5102 ](https://www.afrinmanq.com/index.php?main_page=product_info&products_id=621831) semble étre adapte.
+le devkit jetson nano de dispose pas de sortie audio analogique un dac I2S doit etre présent sur la board [PCM5102 ](https://www.afrinmanq.com/index.php?main_page=product_info&products_id=621831) ou SGTL5000 semble étre adapte.
 
 [Cet écran](https://shop.pimoroni.com/products/1-3-spi-colour-lcd-240x240-breakout) parait adapté en terme de largeur 
 
