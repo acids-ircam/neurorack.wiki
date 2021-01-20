@@ -9,7 +9,7 @@ Jetson nano Dev kit, utiliser se SBC permet l'utilisation de librairies metant �
 * Une sortie audio (avec son potentiometre de volume) mono (privilegier une sortie mono?)
 * Un certain nombre d'entrée cv compatible au format Euro-Rack (5!?)
 
-Bien que compatible aux standard, nos entrées CV et GATE devront etre fortement tolérantes (+/-24v) ouvrant un champ de possibilitées d'interconnections plus la large que le monde des Synthés modulaires Euro-Rack
+Bien que compatible aux standard, nos entrées CV et GATE devront etre fortement tolérantes (+/-24v) ouvrant un champ de possibilitées d'interconnections plus la large qu'au monde des Synthés modulaires Euro-Rack
 
 # **Choix de conception:**
 l'épaisseur de 30mm du DevKit impose une largeur de 8 hp (ou 10...) à la facade du module.
