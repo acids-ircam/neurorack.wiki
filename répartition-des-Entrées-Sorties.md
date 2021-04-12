@@ -8,8 +8,8 @@ Bus i2c dédié aux entrées (cv, gate, et encodeur rotatif) (pin 3et4)
 
 Bus Spi dédié à l'affichage  (19,22,23,24)
 
-interruption encodeur rotatif int1
+interruption encodeur rotatif int1 8
 
-interruption commune aux adc int2
+interruption commune aux adc int2 10
 
-bouton poussoir 
+bouton poussoir 11
