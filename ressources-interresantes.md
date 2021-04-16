@@ -10,7 +10,7 @@
 
 [fiche produit de l'écran OLED(et lien vers une librairie et datasheet)](https://shop.pimoroni.com/products/1-3-spi-colour-lcd-240x240-breakout)
 
-[fiche produit de l'encodeure rotatif(librairie,lib. et datasheet)](https://shop.pimoroni.com/products/rgb-encoder-breakout)
+[fiche produit de l'encodeur rotatif(librairie,lib. et datasheet)](https://shop.pimoroni.com/products/rgb-encoder-breakout)
 
 [details de construction euro-rack](http://www.doepfer.de/a100_man/a100m_e.htm)
 
