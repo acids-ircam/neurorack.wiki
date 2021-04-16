@@ -1,0 +1,1 @@
+![Schematic_Impact-Synth-Hardware_2021-04-16](https://user-images.githubusercontent.com/7695290/115061847-f3377a80-9ee9-11eb-898f-f82085c93347.png)
